@@ -1,0 +1,1 @@
+fetch('https://jsonblob.com/api/jsonBlob/1369684244125696000').then(r=>r.text()).then(t=>{document.querySelector('.CodeMirror-code, [data-testid="editor-body"], textarea').value=t;console.log('done',t.length)})
